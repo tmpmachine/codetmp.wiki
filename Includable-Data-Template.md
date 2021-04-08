@@ -1,4 +1,4 @@
-Code below will replace this tag with `data.json` file content. Works with both single and double quote. Do not use extra spaces.
+Easily include file content with reserved `<file>` tag.
 
 ```html
 <file src="data.json"></file>
