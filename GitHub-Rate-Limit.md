@@ -6,4 +6,4 @@ When using the built-in GITHUB_TOKEN, the rate limit is 1,000 requests per hour 
 # Set Personal Access Token
 GitHub token can be set from **Settings** window under **GitHub Token** section. To prevent third party from stealing token, Codetmp will not save your token in browser storage. Token is valid until the application is closed.
 
-This behavior however, will change in the future by providing options to store token locally in browser storage or inside Codetmp environment files. 
+![](https://lh3.googleusercontent.com/-jnmKypRFr2k/YId-4geYqII/AAAAAAAAPQw/nCKCHKgaEuMDjkSdp3KL5nxyHxgt_wbxACLcBGAsYHQ/image.png)
