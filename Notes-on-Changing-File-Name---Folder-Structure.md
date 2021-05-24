@@ -1,0 +1,1 @@
+Make sure to always check `codetmp/sw.js` if the file is included as a cache.
