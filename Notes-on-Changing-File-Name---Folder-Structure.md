@@ -1,1 +1,1 @@
-Make sure to always check `codetmp/sw.js` if the file is included as a cache.
+Make sure to make changes to `codetmp/sw.js` if the file is included as a cache.
