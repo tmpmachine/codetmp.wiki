@@ -5,3 +5,7 @@ Welcome to the codetmp wiki!
 - [Working with local files](https://github.com/tmpmachine/codetmp/wiki/Working-With-Local-Files)
 - [Cloning GitHub repository](https://github.com/tmpmachine/codetmp/wiki/GitHub-Rate-Limit)
 - [Include file content with `<file>` tag.](https://github.com/tmpmachine/codetmp/wiki/Include-File-Content)
+
+
+# Development Notes
+- [Changing File Name and Folder Structure](https://github.com/tmpmachine/codetmp/wiki/Notes-on-Changing-File-Name---Folder-Structure)
