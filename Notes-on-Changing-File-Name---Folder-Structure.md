@@ -1,1 +1,1 @@
-Make sure to make changes to `codetmp/sw.js` if the file is included as a cache. Otherwise that specific file won't be accessible when going offline.
+Make sure to make changes to cached file name (and path) in `codetmp/sw.js` if the file is included as a cache. Otherwise that specific file won't be accessible when going offline.
