@@ -9,4 +9,4 @@ Welcome to the codetmp wiki!
 
 # Development Notes
 - [Writing You Own Component](https://github.com/tmpmachine/codetmp/wiki/Writing-Your-Own-Component)
-- [Changing File Name and Folder Structure](https://github.com/tmpmachine/codetmp/wiki/Notes-on-Changing-File-Name---Folder-Structure)
+- [Make Some Files Available Offline](https://github.com/tmpmachine/codetmp/wiki/Make-Some-Files-Available-Offline)
