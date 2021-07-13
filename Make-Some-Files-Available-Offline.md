@@ -11,3 +11,8 @@ self.addEventListener('install', function(event) {
     '/assets/ace/theme-codetmp.js',
   ..
 ```
+
+Don't forget to increase cache version.
+```js
+let cacheVersion = '7.2782';
+```
