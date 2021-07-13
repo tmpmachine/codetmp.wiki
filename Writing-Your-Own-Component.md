@@ -80,4 +80,4 @@ componentLoader.load([
 ```
 
 ## Make if Available Offline
-Read more : [Make Some Files Available Offline](https://github.com/tmpmachine/codetmp/wiki/Make-Some-Files-Available-Offline)
+Read more : [Make Some Files Available Offline](https://github.com/tmpmachine/codetmp/wiki/Make-Some-Files-Available-Offline).
