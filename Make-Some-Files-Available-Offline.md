@@ -1,4 +1,4 @@
-Make sure to make changes to cached file name (and path) in `codetmp/sw.js` if the file is included as a cache. Otherwise that specific file won't be accessible when going offline.
+Register file path that need to be available in offline mode in `codetmp/sw.js`.
 
 ```javascript
 self.addEventListener('install', function(event) {
@@ -12,7 +12,7 @@ self.addEventListener('install', function(event) {
   ..
 ```
 
-Don't forget to increase cache version.
+Don't forget to increase `cacheVersion`.
 ```js
 let cacheVersion = '7.2782';
 ```
