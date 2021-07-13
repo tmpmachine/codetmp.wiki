@@ -1,3 +1,4 @@
+## Example 
 Easily include file content in another file with reserved `<file>` tag. This is the default preview behavior and currently there's no way to disable it.
 
 ```html
