@@ -7,7 +7,7 @@ Welcome to the codetmp wiki!
 - [Include file content with `<file>` tag.](https://github.com/tmpmachine/codetmp/wiki/Include-File-Content)
 
 # Building Your Codebase
-- [Files API](https://github.com/tmpmachine/codetmp/wiki/CodeTMP-Files-API)
+- [Files API](https://github.com/tmpmachine/codetmp/wiki/Files-API)
 
 # Development Notes
 - [Writing You Own Component](https://github.com/tmpmachine/codetmp/wiki/Writing-Your-Own-Component)
