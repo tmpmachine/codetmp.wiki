@@ -6,6 +6,8 @@ Welcome to the codetmp wiki!
 - [Cloning GitHub repository](https://github.com/tmpmachine/codetmp/wiki/GitHub-Rate-Limit)
 - [Include file content with `<file>` tag.](https://github.com/tmpmachine/codetmp/wiki/Include-File-Content)
 
+# Building Your Codebase
+- [CodeTMP-Files-API](https://github.com/tmpmachine/codetmp/wiki/CodeTMP-Files-API)
 
 # Development Notes
 - [Writing You Own Component](https://github.com/tmpmachine/codetmp/wiki/Writing-Your-Own-Component)
