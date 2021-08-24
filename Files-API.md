@@ -5,7 +5,7 @@ fetch('codetmp/files', {
   method: 'POST',
   body: JSON.stringify({
     name:'app.data',
-    content: '',
+    content: 'Hello world',
   }),
 });
 ```
@@ -16,7 +16,7 @@ fetch('codetmp/files', {
   method: 'POST',
   body: JSON.stringify({
     name:'app.data',
-    content: '',
+    content: 'Hello world',
     path: 'data/',
   }),
 });
