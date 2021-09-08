@@ -1,7 +1,7 @@
 # Create a File
 Create a new file on current path.
 ```js
-fetch('codetmp/files', {
+fetch('/codetmp/files', {
   method: 'POST',
   body: JSON.stringify({
     name:'app.data',
@@ -12,7 +12,7 @@ fetch('codetmp/files', {
 
 You can create file on a specific path by specifying `path` key on request body.
 ```js
-fetch('codetmp/files', {
+fetch('/codetmp/files', {
   method: 'POST',
   body: JSON.stringify({
     name:'app.data',
