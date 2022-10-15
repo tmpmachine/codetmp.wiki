@@ -42,6 +42,7 @@ You may want to change the target folder to be uploaded to firebase hosting by c
 ```json
 {
    ...
+   "target": "codetmp",
    "public": "codetmp", // change to deploy/codetmp to deploy the build files
    ...
 }
