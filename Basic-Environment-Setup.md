@@ -1,0 +1,34 @@
+# Linux
+
+# Install necessary tools
+```bash
+// install nodeJS & NPM
+sudo apt-get update
+sudo apt install nodejs
+sudo apt install npm
+
+// install repository packages, execute inside codetmp folder
+npm install
+
+// install firebase CLI
+sudo npm install -g firebase-tools
+```
+
+# Running Codetmp
+Open `codetmp/index.html`.
+
+Codetmp will preview your code in `cpreview.web.app` by default. To target preview site to local environment, setup a local server for `codetmp/cpreview`, then change `previewUrl` in `codetmp/js/components/preview.js` to your desired host.
+
+# Building Codetmp
+```bash
+node build
+```
+A folder named `deploy` will be created along with the build files.
+
+# Deploy to Firebase
+```bash
+// first login to your firebase account
+firebase login
+```
+- You may need to upgrade nodejs version supported by the lastest firebase tools.
+- You may need to install required repository to install the latest version of nodejs.
