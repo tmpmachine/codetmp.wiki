@@ -1,6 +1,6 @@
-# Linux
+# Linux Setup
 
-# Install necessary tools
+## Install necessary tools
 ```bash
 // install nodeJS & NPM
 sudo apt-get update
@@ -32,3 +32,17 @@ firebase login
 ```
 - You may need to upgrade nodejs version supported by the lastest firebase tools.
 - You may need to install required repository to install the latest version of nodejs.
+
+```bash
+firebase deploy --only hosting:codetmp
+```
+Replace `codetmp` with the target hosting name.
+
+You may want to change the target folder to be uploaded to firebase hosting by changing below value in `firebase.json`.
+```json
+{
+   ...
+   "public": "codetmp", // change to deploy/codetmp to deploy the build files
+   ...
+}
+```
